@@ -14,6 +14,14 @@ A complete **Machine Learning web application** that predicts whether a customer
 > Open `http://localhost:5000` after running the app locally (see setup below).
 
 ---
+<img width="1600" height="766" alt="Home Page" src="https://github.com/user-attachments/assets/6c525250-cbe1-48bd-bfa3-42b3ecb024bd" />
+
+
+<img width="1351" height="720" alt="customer-financial-details" src="https://github.com/user-attachments/assets/5f43fed3-4d83-4f82-82f1-7b0b5f0401da" />
+
+
+<img width="1318" height="801" alt="prediction-result" src="https://github.com/user-attachments/assets/5f92b023-d80f-4593-9134-fba884a94b5e" />
+
 
 ## 📸 Features
 
